@@ -1,5 +1,9 @@
 # injspoof
 
+> [!WARNING]
+> **This project is no longer maintained and is archived.**
+> Development continues at [x1cen/evasion](https://github.com/x1cen/evasion).
+
 injspoof is a high-performance Layer-2 packet tunnel. It takes UDP traffic from a
 local application, wraps each datagram in a raw Ethernet frame whose source IP is
 drawn from a configurable pool, and ships it to a remote peer. A 5-byte Host
